@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows10.0.19041.0</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Version>0.3.1</Version>
+    <ApplicationIcon>Assets/VideoFirst.ico</ApplicationIcon>
+    <Product>VideoFirst</Product>
+    <Description>Pause NetEase Cloud Music when another Windows app plays audible sound.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="NAudio.Wasapi" Version="3.3.0" />
+    <EmbeddedResource Include="ThirdParty/NAudio-LICENSE.txt" />
+    <EmbeddedResource Include="Assets/VideoFirst.ico" LogicalName="VideoFirst.AppIcon.ico" />
+  </ItemGroup>
+</Project>
